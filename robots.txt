@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /tudo-website/dang-ky/
+
+Sitemap: https://quanghaile3001.github.io/tudo-website/sitemap.xml
